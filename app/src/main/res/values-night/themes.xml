@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Jiangli_app" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#90CAF9</item>
+        <item name="colorPrimaryDark">#1565C0</item>
+        <item name="colorAccent">#FFB74D</item>
+        <item name="android:statusBarColor">#0D47A1</item>
+    </style>
+</resources>
